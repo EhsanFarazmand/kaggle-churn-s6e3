@@ -1,0 +1,101 @@
+# ============================================
+# Kaggle Competition Data (DO NOT COMMIT)
+# ============================================
+# Training and test data files
+*.csv
+/input/
+/output/
+/data/
+/kaggle/
+train.csv
+test.csv
+*.zip
+
+# ============================================
+# Model and Checkpoint Files
+# ============================================
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.pth
+/models/
+/checkpoints/
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ============================================
+# Virtual Environments
+# ============================================
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# ============================================
+# IDE & Editor
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+.env.local
+
+# ============================================
+# Jupyter Notebook
+# ============================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+*.ipynb
+!01_predict-customer-churn-pg-6-3.ipynb
+
+# ============================================
+# Testing & Coverage
+# ============================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# ============================================
+# Misc
+# ============================================
+*.log
+*.pot
+*.mo
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
